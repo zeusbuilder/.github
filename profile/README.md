@@ -24,5 +24,6 @@ Our blocks carry `Zeus` in extraData. The fee recipient and builder BLS key are 
 - Docs: https://docs.zeusbuilder.xyz
 - X: https://x.com/zeusbuilderxyz
 - Telegram: https://t.me/zeusbuilder
+- Discord: https://zeus.page/discord
 - Email: builders@zeusbuilder.xyz
 - Security: security@zeusbuilder.xyz
