@@ -1,6 +1,6 @@
 # Zeus
 
-Zeus is an Ethereum block builder. We build blocks and submit bids to multiple MEV-Boost relays.
+An Ethereum block builder. Send bundles and private transactions, never sent to the public mempool.
 
 ### Send bundles
 
